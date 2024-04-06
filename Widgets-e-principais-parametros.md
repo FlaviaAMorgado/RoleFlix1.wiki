@@ -1,7 +1,7 @@
 * **ElevatedButton:**
 O ElevatedButton será utilizado na tela inicial e na tela informativa, com o objetivo de retornar a tela anterior. Para aplicar um ElevatedButton no Flutter é necessário adicionar o widget, personalizar o botão e especificar a função que será executada quando ele for pressionado.
 Código:
-> ` Center(`
+>        ` Center(`
 >         `child: ElevatedButton(`
 >           `onPressed: () {`
 >             `// Navega de volta à tela anterior`
@@ -25,7 +25,7 @@ Código:
 * **ScrollBar:**
 A ScrollBar será utilizada na tela inicial, ela irá permitir que os usuários naveguem pelas peças teatrais que não cabem completamente na tela. Para aplicar uma ScrollBar é necessário utilizar o widget ScrollBar e personalizar de acordo com a nossa aplicação.
 Código:
-> `Scrollbar(`
+>       `Scrollbar(`
 >       `// Espessura da scrollbar (ajuste conforme necessário)`
 >       `thickness: 10,`
 >       `// Tornar o polegar da scrollbar sempre visível`
