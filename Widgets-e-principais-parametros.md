@@ -45,4 +45,45 @@ Código:
 >   `);`
 
 
+* **ImageButton:**
+	Para fazermos o ImageButton vamos usar o IconButton será utilizado na tela principal, com o objetivo de fazer a navegação entre as telas. 
+Código:
+>         ` body: Center(`
+>         `child: Container(`
+>           `child: IconButton(`
+>             `icon: Image.network('URL_DA_IMAGEM'),`
+>             `onPressed: () {`
+>               `Navigator.push(`
+>                 `context,`
+>                 `MaterialPageRoute(builder: (context) => NewScreen()),`
+>               `);`
+>             `},`
+>           `),`
+>         `),`
+>       `),`
+>     `);`
+>   `}`
+
+**Explicação do código:**
+icon: Image.network('URL_DA_IMAGEM'): Aqui, estamos usando o widget Image.network para carregar uma imagem da internet. Você deve substituir 'URL_DA_IMAGEM' pela URL da imagem que você deseja usar.
+onPressed: () { ... }: Esta é a função que será chamada quando o botão for pressionado. Neste caso, estamos usando o Navigator.push para navegar para uma nova tela (NewScreen).
+
+
+* **Image:**
+	Para adicionarmos uma imagem em nosso aplicativo vamos usar a widget Image.asset em todas as telas.
+Código
+
+> ` body: Center(`
+>           `child: Image.asset('assets/images/sua_imagem.png'),`
+>         `),`
+
+
+**Explicação do código:**
+ - Image.asset: ('assets/images/sua_imagem.png') é onde a imagem é realmente carregada e exibida. Vamos substituir 'assets/images/sua_imagem.png' pelo caminho para a imagem que vamos mostrar. Esta imagem deve estar localizada na pasta de assets.
+- Devemos lembrar de adicionar o caminho da imagem no arquivo pubspec.yaml sob a seção flutter/assets. 
+Codigo:
+flutter:
+  assets:
+    - assets/images/sua_imagem.png
+
 
