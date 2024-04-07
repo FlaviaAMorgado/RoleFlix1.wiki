@@ -1,16 +1,16 @@
 * **ElevatedButton:**
 O ElevatedButton será utilizado na tela inicial e na tela informativa, com o objetivo de retornar a tela anterior. Para aplicar um ElevatedButton no Flutter é necessário adicionar o widget, personalizar o botão e especificar a função que será executada quando ele for pressionado.
 Código:
->        ` Center(`
->         `child: ElevatedButton(`
->           `onPressed: () {`
->             `// Navega de volta à tela anterior`
->             `Navigator.pop(context);`
->           `},`
->           `child: Text('Exit'),`
->         `),`
->       `),`
->     `);`
+>         Center(
+>          child: ElevatedButton(
+>            onPressed: () {
+>             // Navega de volta à tela anterior
+>             Navigator.pop(context);
+>           },
+>           child: Text('Exit'),
+>         ),`
+>       ),`
+>     );`
 
 
 * **Container:**
