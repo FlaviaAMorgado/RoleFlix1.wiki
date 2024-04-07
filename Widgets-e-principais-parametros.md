@@ -16,53 +16,53 @@ Código:
 * **Container:**
 O Container será utilizado na tela inicial e na tela informativa, atrás das informações e fotos das peças teatrais. Tem como objetivo de decorar a aplicação, deixando-a harmônica. Para aplicar o Container no Flutter é necessário cria-lo, definir uma cor de fundo, sua altura e largura. 
 Código:
->              ` Container(`
->                 `width: 200,`
->                 `height: 200,`
->                 `color: Colors.blue, // Cor de fundo do container`
-> `)`
+>               Container(
+>                 width: 200,
+>                 height: 200,
+>                 color: Colors.blue, // Cor de fundo do container
+>               )
 
 * **ScrollBar:**
 A ScrollBar será utilizada na tela inicial, ela irá permitir que os usuários naveguem pelas peças teatrais que não cabem completamente na tela. Para aplicar uma ScrollBar é necessário utilizar o widget ScrollBar e personalizar de acordo com a nossa aplicação.
 Código:
->       `Scrollbar(`
->       `// Espessura da scrollbar (ajuste conforme necessário)`
->       `thickness: 10,`
->       `// Tornar o polegar da scrollbar sempre visível`
->       `thumbVisibility: true,`
->       `// Arredondar as bordas do polegar da scrollbar`
->       `radius: const Radius.circular(10),`
->       `child: ListView.builder(`
->         `itemCount: _myList.length, `
->         `itemBuilder: (context, index) => Card(`
->           `key: ValueKey(_myList[index]),`
->           `child: ListTile(`
->             `title: Text(_myList[index]),`
->           `),`
->         `),`
->       `),`
->     `),`
->   `);`
+>       Scrollbar(
+>        // Espessura da scrollbar (ajuste conforme necessário)
+>        thickness: 10,
+>        // Tornar o polegar da scrollbar sempre visível
+>        thumbVisibility: true,
+>        // Arredondar as bordas do polegar da scrollbar
+>        radius: const Radius.circular(10),
+>         child: ListView.builder(
+>          itemCount: _myList.length, 
+>          itemBuilder: (context, index) => Card(
+>            key: ValueKey(_myList[index]),
+>             child: ListTile(
+>              title: Text(_myList[index]),
+>           ),
+>         ),
+>       ),
+>     ),
+>   );
 
 
 * **ImageButton:**
 	Para fazermos o ImageButton vamos usar o IconButton será utilizado na tela principal, com o objetivo de fazer a navegação entre as telas. 
 Código:
->         ` body: Center(`
->         `child: Container(`
->           `child: IconButton(`
->             `icon: Image.network('URL_DA_IMAGEM'),`
->             `onPressed: () {`
->               `Navigator.push(`
->                 `context,`
->                 `MaterialPageRoute(builder: (context) => NewScreen()),`
->               `);`
->             `},`
->           `),`
->         `),`
->       `),`
->     `);`
->   `}`
+>          body: Center(
+>           child: Container(
+>            child: IconButton(
+>              icon: Image.network('URL_DA_IMAGEM'),
+>              onPressed: () {
+>                Navigator.push(
+>                  context,
+>                  MaterialPageRoute(builder: (context) => NewScreen()),
+>                );
+>              },
+>            ),
+>          ),
+>        ),
+>      );
+>    }
 
 **Explicação do código:**
 icon: Image.network('URL_DA_IMAGEM'): Aqui, estamos usando o widget Image.network para carregar uma imagem da internet. Você deve substituir 'URL_DA_IMAGEM' pela URL da imagem que você deseja usar.
@@ -73,9 +73,9 @@ onPressed: () { ... }: Esta é a função que será chamada quando o botão for 
 	Para adicionarmos uma imagem em nosso aplicativo vamos usar a widget Image.asset em todas as telas.
 Código
 
-> ` body: Center(`
->           `child: Image.asset('assets/images/sua_imagem.png'),`
->         `),`
+>  body: Center(
+>           child: Image.asset('assets/images/sua_imagem.png'),
+>         ),
 
 
 **Explicação do código:**
