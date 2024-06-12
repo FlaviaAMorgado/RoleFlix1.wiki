@@ -6,5 +6,5 @@ Na tela principal nós mudamos o formato do container para conseguir adicionar a
  - 3° 
 Na tela informativa apenas mudamos os dados que iriam aparecer para a veridicidade do mesmo.
 
-* Não houve grandes mudanças, apenas ajustes para implementar as requisições feitas *
+_Não houve grandes mudanças, apenas ajustes para implementar as requisições feitas_
 
