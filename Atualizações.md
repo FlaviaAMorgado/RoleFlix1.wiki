@@ -6,7 +6,7 @@ Na tela principal nós mudamos o formato do container para conseguir adicionar a
  - 3° 
 Na tela informativa apenas mudamos os dados que iriam aparecer para a veridicidade do mesmo.
 
-//Para ter acesso ao novo prototipo apenas clique na página 
+*Para ter acesso ao novo prototipo apenas clique na página "Protótipo, mapa e descrição"
 
 _Não houve grandes mudanças, apenas ajustes para implementar as requisições feitas._
 
