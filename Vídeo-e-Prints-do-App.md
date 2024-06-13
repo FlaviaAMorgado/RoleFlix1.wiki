@@ -12,4 +12,5 @@
 
 
 - Vídeo do funcionamento do aplicativo por completo.
-  - Add vd
+https://github.com/FlaviaAMorgado/RoleFlix1/assets/127445372/7b5e6a7b-9ff3-479e-8920-3f8652b037a6
+
