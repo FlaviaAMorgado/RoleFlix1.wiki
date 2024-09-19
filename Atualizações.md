@@ -10,3 +10,5 @@ Na tela informativa apenas mudamos os dados que iriam aparecer para a veridicida
 
 _Não houve grandes mudanças, apenas ajustes para implementar as requisições feitas._
 
+*Atualizações 3° Bimestre*
+ - Adicionamos um botão para realizar a intent explicita que leva para o site da respectiva peça teatral.  
