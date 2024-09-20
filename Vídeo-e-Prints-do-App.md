@@ -12,5 +12,6 @@
 
 
 - Vídeo do funcionamento do aplicativo por completo.
-https://github.com/FlaviaAMorgado/RoleFlix1/assets/127445372/7b5e6a7b-9ff3-479e-8920-3f8652b037a6
+<!---https://github.com/FlaviaAMorgado/RoleFlix1/assets/127445372/7b5e6a7b-9ff3-479e-8920-3f8652b037a6--->
+https://github.com/user-attachments/assets/ddea248d-d416-45a2-97f1-ff2013c13564
 
